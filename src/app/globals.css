@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+.font-press {
+  font-family: var(--font-press-start);
+}
+
+.font-heading {
+  font-family: var(--font-big-shoulders-inline);
+}
+
+.font-londrina {
+  font-family: var(--font-londrina);
+}
+
+body{
+  background-color: #000000;
+  color: #ffffff;
+}
